@@ -16,4 +16,13 @@ Examples of these look like the following....
 
 <p>The app you will use to code the drone in this book is the Tynker App. There are other apps available that offer similar functionality like Tickle, but we will be using Tynker. The App is available in both the iOS App Store for Apple devices and Google Play Store for Android devices.</p>
 
+<img src="images/tools/required-app/google-play-logo.png" />
+
+<p>In the Google play store search for Tynker</p>
+
+<p>When you see the results, there might be two options. Choose the <span style="color: red;">Red</span> Icon that is FREE. The name of the app is Tynker - Learn to code</p>
+
+<img src="images/tools/required-app/google-play-store.png" />
+
+
 ### Approved Drones
