@@ -1,7 +1,3 @@
-**Acknowledgments**
-
-**© Copyrighted ™ Trademarked Material**
-
 **Tools**
 
 * Devices (Android & iOS)
@@ -28,4 +24,8 @@
 * Lesson 8: Functions
 
 **Resources and Notes**
+
+**Acknowledgments**
+
+**© Copyrighted ™ Trademarked Material**
 
