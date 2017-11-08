@@ -17,7 +17,7 @@
 
  ### Organizations that have used this guide...
 
-![](groups/envi.png)
-<img src = "groups/hornets-nest.png" width="100"/>
-![](https://irp-cdn.multiscreensite.com/787b40ad/dms3rep/multi/desktop/75thhorizontalgold-1695x413.png)
-![](https://www.powayusd.com/PUSD/media/TBES/img/tigerMascot.png?ext=.png%22) Mrs. Carter's Class from Tierra Bonita Elementary in Poway
+<img src="groups/envi.png" width="200" />
+<img src="groups/hornets-nest.png" width="150"/>
+<img src="https://irp-cdn.multiscreensite.com/787b40ad/dms3rep/multi/desktop/75thhorizontalgold-1695x413.png" width="300" />
+<img src="https://www.powayusd.com/PUSD/media/TBES/img/tigerMascot.png?ext=.png%22" width="100"/> Mrs. Carter's Class from Tierra Bonita Elementary in Poway
