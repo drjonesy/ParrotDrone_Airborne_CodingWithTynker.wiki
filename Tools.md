@@ -41,14 +41,16 @@ Examples of these look like the following....
 
 ### Approved Drones
 
+###### [Mambo](#mambo) | [Cargo Mars](#cargo-mars) | [Cargo Travis](#cargo-travis)
+
 <p>At the time this was published, the only aerial Parrot drones available for coding with the Tynker App were the Mambo, Airborne Cargo, Airborne Night, Rolling Spider, and Swing. !!! Important !!! - Certain Drones have propeller shields (frame attachments) around them that can be detached.</p>
 
 <p>The <strong>MAMBO</strong> comes with premier functionality over most of the mini-drones. It includes a tiny pellet shooter and grabber claws. The newest edition on the market has the option to attach an FPV (First Person View) camera to enable it for FPV racing.</p>		
 
-<img src="images/tools/approved-drones/parrot-mambo-noFPV.png" />
+<img id="mambo" src="images/tools/approved-drones/parrot-mambo-noFPV.png" />
 
 <p>The <strong>AIRBORNE CARGO</strong> is available in two colors: white and yellow. The white drone is the Mars edition; whereas, the yellow is the Travis edition. These two drones come with a Lego brick attachment on their backs so you can attach Legos and carry them around like cargo.</p>
 
-<img src="images/tools/approved-drones/parrot-mars.png" />
+<img id="cargo-mars" src="images/tools/approved-drones/parrot-mars.png" />
 
-<img src="images/tools/approved-drones/parrot-travis-taxi.png" />
+<img id="cargo-travis" src="images/tools/approved-drones/parrot-travis-taxi.png" />
