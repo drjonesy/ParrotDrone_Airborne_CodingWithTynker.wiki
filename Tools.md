@@ -12,6 +12,7 @@ Examples of these look like the following....
 
 <img src ="images/tools/devices/tablets-android-and-apple.png" />
 
+##### [Devices](#devices) | [Required App](#required-app) | [Approved Drones](#approved-drones)
 ### Required App
 
 <p>The app you will use to code the drone in this book is the Tynker App. There are other apps available that offer similar functionality like Tickle, but we will be using Tynker. The App is available in both the iOS App Store for Apple devices and Google Play Store for Android devices.</p>
@@ -33,5 +34,5 @@ Examples of these look like the following....
 <p>Use the app store to search for <strong>Tynker</strong>. Just like the Android users, you will see two results; both a Free and Paid edition. Download the FREE Red edition. 
 	<strong>Tynker - Learn to code</strong></p>
 
-
+##### [Devices](#devices) | [Required App](#required-app) | [Approved Drones](#approved-drones)
 ### Approved Drones
