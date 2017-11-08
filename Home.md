@@ -1,8 +1,6 @@
 ![](wiki-cover.png)
 
-Ryan Jones
-
-github.com/drjonesy
-
-© COPYRIGHT RYAN JONES 2017
+<p align="center">Ryan Jones</p>p>
+<p align="center">github.com/drjonesy</p>
+<p align="center">© COPYRIGHT RYAN JONES 2017</p>
 
