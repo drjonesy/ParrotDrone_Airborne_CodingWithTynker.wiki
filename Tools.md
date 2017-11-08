@@ -20,7 +20,7 @@ Examples of these look like the following....
 
 <p>In the Google play store search for Tynker</p>
 
-<p>When you see the results, there might be two options. Choose the **Red** Icon that is FREE. The name of the app is Tynker - **Learn to code**</p>
+<p>When you see the results, there might be two options. Choose the <b>Red</b> Icon that is FREE. The name of the app is Tynker - <strong>Learn to code</strong></p>
 
 <img src="images/tools/required-app/google-play-store.png" />
 
