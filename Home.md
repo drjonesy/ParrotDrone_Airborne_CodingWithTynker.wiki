@@ -1,1 +1,8 @@
-Welcome to the ParrotDrone_Airborne_CodingWithTynker wiki!
+![](wiki-cover.png)
+
+Ryan Jones
+
+github.com/drjonesy
+
+© COPYRIGHT RYAN JONES 2017
+
