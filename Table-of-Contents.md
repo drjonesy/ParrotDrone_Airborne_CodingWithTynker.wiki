@@ -1,5 +1,7 @@
 **Acknowledgments**
 
+**© Copyrighted ™ Trademarked Material**
+
 **Tools**
 
 * Devices (Android & iOS)
