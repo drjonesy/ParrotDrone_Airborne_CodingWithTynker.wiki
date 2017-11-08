@@ -24,5 +24,12 @@ Examples of these look like the following....
 
 <img src="images/tools/required-app/google-play-store.png" />
 
+<p>Apple iPad users</p>
+
+<img src="images/tools/required-app/apple-app-store.png" />
+
+<p>Use the app store to search for <strong>Tynker</strong>. Just like the Android users, you will see two results; both a Free and Paid edition. Download the FREE Red edition. 
+	<strong>Tynker - Learn to code</strong></p>
+
 
 ### Approved Drones
