@@ -36,3 +36,13 @@ Examples of these look like the following....
 
 ##### [Devices](#devices) | [Required App](#required-app) | [Approved Drones](#approved-drones)
 ### Approved Drones
+
+<img src="images/tools/approved-drones/parrot-mini-logo.png" />
+
+### Approved Drones
+
+<p>At the time this was published, the only aerial Parrot drones available for coding with the Tynker App were the Mambo, Airborne Cargo, Airborne Night, Rolling Spider, and Swing. !!! Important !!! - Certain Drones have propeller shields (frame attachments) around them that can be detached.</p>
+
+<p>The <strong>MAMBO</strong> comes with premier functionality over most of the mini-drones. It includes a tiny pellet shooter and grabber claws. The newest edition on the market has the option to attach an FPV (First Person View) camera to enable it for FPV racing.</p>		
+
+<img src="images/tools/approved-drones/parrot-mambo-noFPV.png" />
