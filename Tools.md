@@ -41,7 +41,7 @@ Examples of these look like the following....
 
 ### Approved Drones
 
-###### [Mambo](#mambo) | [Cargo Mars](#cargo-mars) | [Cargo Travis](#cargo-travis) | [Night Maclane](#night-maclane) | [Night Blaze](#night-blaze) | [Night S.W.A.T.](#night-swat) | [Rolling Spider](#rolling-spider) | [Swing](#swing)
+###### [Mambo](#mambo) | [Airborne Cargo Drones](#airborne-cargo) | [Airborne Night Drones](#airborne-night) | [Rolling Spider](#rolling-spider) | [Swing](#swing)
 
 <p>At the time this was published, the only aerial Parrot drones available for coding with the Tynker App were the Mambo, Airborne Cargo, Airborne Night, Rolling Spider, and Swing. !!! Important !!! - Certain Drones have propeller shields (frame attachments) around them that can be detached.</p>
 
