@@ -46,3 +46,9 @@ Examples of these look like the following....
 <p>The <strong>MAMBO</strong> comes with premier functionality over most of the mini-drones. It includes a tiny pellet shooter and grabber claws. The newest edition on the market has the option to attach an FPV (First Person View) camera to enable it for FPV racing.</p>		
 
 <img src="images/tools/approved-drones/parrot-mambo-noFPV.png" />
+
+<p>The <strong>AIRBORNE CARGO</strong> is available in two colors: white and yellow. The white drone is the Mars edition; whereas, the yellow is the Travis edition. These two drones come with a Lego brick attachment on their backs so you can attach Legos and carry them around like cargo.</p>
+
+<img src="images/tools/approved-drones/parrot-mars.png" />
+
+<img src="images/tools/approved-drones/parrot-travis-taxi.png" />
