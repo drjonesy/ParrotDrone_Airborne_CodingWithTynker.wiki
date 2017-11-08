@@ -1,4 +1,4 @@
-[Devices](#devices) | [Required App](#required-app) | [Approved Drones](#approved-drones)
+##### [Devices](#devices) | [Required App](#required-app) | [Approved Drones](#approved-drones)
 
 <p>Before we get into the required Tools needed, it is important that you can read English and have a basic understanding of numbers. There are three required tools: A tablet, the free Tynker application, and an approved programmable drone. To succeed in the course you need to be hands on.</p>
 
