@@ -1,9 +1,9 @@
 # Tools
-[Devices (Android & iOS)](#)
+[Devices (Android & iOS)](/tools)
 
-[Required App](#)
+[Required App](/tools/#required-app)
 
-[Approved Drones](#)
+[Approved Drones](tools/#approved-drones)
 
 # Setup
 [How to Create a New Project (Tynker App)](#)
