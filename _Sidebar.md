@@ -14,7 +14,7 @@
 
 [How to connect the Drone to Bluetooth](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/How-to-connect-the-Drone-to-Bluetooth)
 
-[Required for All New Drone Projects](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/#)
+[Required for All New Drone Projects](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/Required-for-All-New-Drone-Projects)
 
 # Start Coding
 [Lesson 1: Testing the Drone](#)
