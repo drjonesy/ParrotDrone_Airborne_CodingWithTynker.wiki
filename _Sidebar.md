@@ -10,7 +10,7 @@
 
 [How to Remove an Actor (Tynker App)](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/How-to-Remove-an-Actor)
 
-[How to add a Drone/Robot (Tynker App)](#)
+[How to add a Drone/Robot (Tynker App)](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/How-to-add-a-Drone-or-Robot)
 
 [How to connect the Drone to Bluetooth](#)
 
