@@ -1,9 +1,9 @@
 # Tools
-[Devices (Android & iOS)](/tools)
+[Devices (Android & iOS)](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/tools)
 
-[Required App](/tools/#required-app)
+[Required App](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/tools/#required-app)
 
-[Approved Drones](tools/#approved-drones)
+[Approved Drones](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/tools/#approved-drones)
 
 # Setup
 [How to Create a New Project (Tynker App)](#)
