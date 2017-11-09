@@ -12,9 +12,9 @@
 
 [How to add a Drone/Robot (Tynker App)](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/How-to-add-a-Drone-or-Robot)
 
-[How to connect the Drone to Bluetooth](#)
+[How to connect the Drone to Bluetooth](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/How-to-connect-the-Drone-to-Bluetooth)
 
-[Required for All New Drone Projects](#)
+[Required for All New Drone Projects](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/#)
 
 # Start Coding
 [Lesson 1: Testing the Drone](#)
