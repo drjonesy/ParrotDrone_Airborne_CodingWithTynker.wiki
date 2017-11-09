@@ -33,8 +33,9 @@
 
 [Lesson 8: Functions](#)
 
-# [Resources and Notes](#)
+# Other
+[Resources and Notes](#)
 
-# [Acknowledgments]()
+[Acknowledgments](#)
 
-# [© Copyrighted ™ Trademarked Material](#)
+[© Copyrighted ™ Trademarked Material](#)
