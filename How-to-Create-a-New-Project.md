@@ -1,5 +1,3 @@
-# How to Create a New Project (Tynker App)
-
 1. Load up the Tynker App on your Tablet
 
 <img src="images/setup/new-project/tynker-icon.png" />
