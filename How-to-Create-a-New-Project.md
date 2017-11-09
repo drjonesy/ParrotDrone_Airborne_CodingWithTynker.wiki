@@ -6,7 +6,7 @@
 
 2. Click the Projects button
 
-<img src="images/setup/new-project/project-bar.png" />
+<img src="images/setup/new-project/projects-bar.png" />
 
 3. Click <strong>the + box</strong> to Create a New Project
 
