@@ -58,7 +58,7 @@ Examples of these look like the following....
 <p>The <strong>AIRBORNE NIGHT</strong> looks almost exactly identical to the Airborne Cargo drones and it is except for two changes. The Night Drone does not come with a Lego attachment on its back. Instead, it comes with headlights that can be turned on / off, dimmed, flickered, and slow flashing. At full strength these tiny beams of light are blinding!</p>
 <p>The night drone comes in three body styles: Maclane, Blaze, and S.W.A.T.</p>
 
-<img name="airborne-night" src="images/tools/approved-drones/parrot-travis-taxi.png" />
+<img name="airborne-night" src="images/tools/approved-drones/parrot-night-drones.png" />
 
 <p>The <strong>ROLLING SPIDER</strong> body looks similar to all the Airborne Drones. The key difference in this drone is the plastic wheels that can be attached to it. If you want a drone that can also act as ground vehicle then this might be a good choice.</p>
 
