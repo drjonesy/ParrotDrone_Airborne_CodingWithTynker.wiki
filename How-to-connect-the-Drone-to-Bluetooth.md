@@ -1,3 +1,5 @@
+###### [iOS Apple](#ios-bluetooth) | [Android Option 1](#android-bluetooth-1) | [Android Option 2](#android-bluetooth-2)
+
 1. Before connecting the drone to bluetooth you must make sure the battery is properly inserted into the drone. Make sure the clip and bumps are face up. Take at look at the following images for a better understanding. The Battery must be pushed in all the way. It should make a slight snap or clipping sound when it is fully inserted.
 
 <img src="images/setup/connect-to-bluetooth/inserting-battery.png">
@@ -6,7 +8,9 @@
 
 3. Next make sure your bluetooth is enabled on your bluetooth tablet. Android and iOS are different. I will go over both now.
 
-<img src="images/setup/connect-to-bluetooth/ios-and-bluetooth.png">
+###### [iOS Apple](#ios-bluetooth) | [Android Option 1](#android-bluetooth-1) | [Android Option 2](#android-bluetooth-2)
+
+<img name="ios-bluetooth" src="images/setup/connect-to-bluetooth/ios-and-bluetooth.png">
 
 iOS devices are simple. Take your finger and slide up from the bottom of the tablet's screen. A menu will will appear with icons. The icons that are colored blue are enabled. If your Bluetooth icon isn't blue, then tap it to enable bluetooth.
 
@@ -16,7 +20,9 @@ iOS devices are simple. Take your finger and slide up from the bottom of the tab
 
 <img src="images/setup/connect-to-bluetooth/bluetooth-ios-11.png">
 
-<img src="images/setup/connect-to-bluetooth/android-and-bluetooth.png">
+###### [iOS Apple](#ios-bluetooth) | [Android Option 1](#android-bluetooth-1) | [Android Option 2](#android-bluetooth-2)
+
+<img name="android-bluetooth-1" src="images/setup/connect-to-bluetooth/android-and-bluetooth.png">
 
 4. Android devices are a little more challenging, because it depends on the device. Some Android devices let you take your finger from the top of the screen and pull down a menu. In this menu you would see the bluetooth icon. -- Clicking on this icon would enable/disable bluetooth or take you to the bluetooth setting where you would enable/disable it.
 
@@ -34,7 +40,9 @@ On the next page you can see the old-fashioned option!
 
 <img src="images/setup/connect-to-bluetooth/android-bluetooth-c3.png">
 
-<img src="images/setup/connect-to-bluetooth/android-and-bluetooth.png">
+###### [iOS Apple](#ios-bluetooth) | [Android Option 1](#android-bluetooth-1) | [Android Option 2](#android-bluetooth-2)
+
+<img name="android-bluetooth-2" src="images/setup/connect-to-bluetooth/android-and-bluetooth.png">
 
 5. The <strong>Old-Fashioned Option</strong> for Android. You only need to do this option if the other Bluetooth enable functionality wasn't available.
 
