@@ -8,7 +8,7 @@
 # Setup
 [How to Create a New Project (Tynker App)](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/How-to-Create-a-New-Project)
 
-[How to Remove an Actor (Tynker App)](#)
+[How to Remove an Actor (Tynker App)](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/The actor will then be removed from the stage)
 
 [How to add a Drone/Robot (Tynker App)](#)
 
