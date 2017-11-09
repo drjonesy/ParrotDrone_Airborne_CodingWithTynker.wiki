@@ -49,20 +49,21 @@ Examples of these look like the following....
 
 <img name="mambo" src="images/tools/approved-drones/parrot-mambo-noFPV.png" />
 
+###### [Mambo](#mambo) | [Airborne Cargo Drones](#airborne-cargo) | [Airborne Night Drones](#airborne-night) | [Rolling Spider](#rolling-spider) | [Swing](#swing)
 <p>The <strong>AIRBORNE CARGO</strong> is available in two colors: white and yellow. The white drone is the Mars edition; whereas, the yellow is the Travis edition. These two drones come with a Lego brick attachment on their backs so you can attach Legos and carry them around like cargo.</p>
 
 <img name="airborne-cargo" src="images/tools/approved-drones/parrot-mars.png" />
 
 <img src="images/tools/approved-drones/parrot-travis-taxi.png" />
 
+###### [Mambo](#mambo) | [Airborne Cargo Drones](#airborne-cargo) | [Airborne Night Drones](#airborne-night) | [Rolling Spider](#rolling-spider) | [Swing](#swing)
 <p>The <strong>AIRBORNE NIGHT</strong> looks almost exactly identical to the Airborne Cargo drones and it is except for two changes. The Night Drone does not come with a Lego attachment on its back. Instead, it comes with headlights that can be turned on / off, dimmed, flickered, and slow flashing. At full strength these tiny beams of light are blinding!</p>
 <p>The night drone comes in three body styles: Maclane, Blaze, and S.W.A.T.</p>
 
 <img name="airborne-night" src="images/tools/approved-drones/parrot-night-drones.png" />
 
-<p></p>
-<p></p>
 
+###### [Mambo](#mambo) | [Airborne Cargo Drones](#airborne-cargo) | [Airborne Night Drones](#airborne-night) | [Rolling Spider](#rolling-spider) | [Swing](#swing)
 <p>The <strong>ROLLING SPIDER</strong> body looks similar to all the Airborne Drones. The key difference in this drone is the plastic wheels that can be attached to it. If you want a drone that can also act as ground vehicle then this might be a good choice.</p>
 
 <h2>Spider Mode</h2>
@@ -73,6 +74,8 @@ Examples of these look like the following....
 <h2>Standard Drone Mode</h2>
 
 <img src="images/tools/approved-drones/parrot-rolling-spider-drone-mode.png" />
+
+###### [Mambo](#mambo) | [Airborne Cargo Drones](#airborne-cargo) | [Airborne Night Drones](#airborne-night) | [Rolling Spider](#rolling-spider) | [Swing](#swing)
 
 <p>The <strong>SWING</strong> is a bit different than most of the mini-drones. It is both a quad-copter and plane. It starts off as a quad-copter and can stay in that mode or it can rotate 30°, 60°, or 90° (degrees) into plane mode where the speed picks up to 18 mph. Be wary of flying this in plane mode indoors unless you have a lot of space.</p>
 
