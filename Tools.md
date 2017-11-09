@@ -62,22 +62,22 @@ Examples of these look like the following....
 
 <p>The <strong>ROLLING SPIDER</strong> body looks similar to all the Airborne Drones. The key difference in this drone is the plastic wheels that can be attached to it. If you want a drone that can also act as ground vehicle then this might be a good choice.</p>
 
-<h5>Spider Mode</h5>
+<h2>Spider Mode</h2>
 <p>It doesn't just make it a ground vehicle, it can also roll up walls and on the ceiling. This is where it gets the name Rolling Spider!</p>
 
 <img name="rolling-spider" src="images/tools/approved-drones/parrot-rolling-spider-mode.png" />
 
-<h5>Standard Drone Mode</h5>
+<h2>Standard Drone Mode</h2>
 
 <img src="images/tools/approved-drones/parrot-rolling-spider-drone-mode.png" />
 
 <p>The <strong>SWING</strong> is a bit different than most of the mini-drones. It is both a quad-copter and plane. It starts off as a quad-copter and can stay in that mode or it can rotate 30°, 60°, or 90° (degrees) into plane mode where the speed picks up to 18 mph. Be wary of flying this in plane mode indoors unless you have a lot of space.</p>
 
-<h5>Quad-Copter Mode</h5>
+<h2>Quad-Copter Mode</h2>
 
 <img src="images/tools/approved-drones/parrot-swing-copter.png" />
 
-<h5>Plane Mode</h5>
+<h2>Plane Mode</h2>
 <p>In plane mode the sound from the Swing almost disappears. Speeds up to <strong>18 MPH</strong></p>
 
 <img src="images/tools/approved-drones/parrot-swing-plane.png" />
