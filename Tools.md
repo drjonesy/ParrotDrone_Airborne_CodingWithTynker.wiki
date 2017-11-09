@@ -51,6 +51,22 @@ Examples of these look like the following....
 
 <p>The <strong>AIRBORNE CARGO</strong> is available in two colors: white and yellow. The white drone is the Mars edition; whereas, the yellow is the Travis edition. These two drones come with a Lego brick attachment on their backs so you can attach Legos and carry them around like cargo.</p>
 
-<img name="cargo-mars" src="images/tools/approved-drones/parrot-mars.png" />
+<img name="airborne-cargo" src="images/tools/approved-drones/parrot-mars.png" />
 
-<img name="cargo-travis" src="images/tools/approved-drones/parrot-travis-taxi.png" />
+<img src="images/tools/approved-drones/parrot-travis-taxi.png" />
+
+<p>The <strong>AIRBORNE NIGHT</strong> looks almost exactly identical to the Airborne Cargo drones and it is except for two changes. The Night Drone does not come with a Lego attachment on its back. Instead, it comes with headlights that can be turned on / off, dimmed, flickered, and slow flashing. At full strength these tiny beams of light are blinding!</p>
+<p>The night drone comes in three body styles: Maclane, Blaze, and S.W.A.T.</p>
+
+<img name="airborne-night" src="images/tools/approved-drones/parrot-travis-taxi.png" />
+
+<p>The <strong>ROLLING SPIDER</strong> body looks similar to all the Airborne Drones. The key difference in this drone is the plastic wheels that can be attached to it. If you want a drone that can also act as ground vehicle then this might be a good choice.</p>
+
+<h5>Spider Mode</h5>
+<p>It doesn't just make it a ground vehicle, it can also roll up walls and on the ceiling. This is where it gets the name Rolling Spider!</p>
+
+<img name="rolling-spider" src="images/tools/approved-drones/parrot-rolling-spider-mode.png" />
+
+<h5>Standard Drone Mode</h5>
+
+<img src="images/tools/approved-drones/parrot-rolling-spider-drone-mode.png" />
