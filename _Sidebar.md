@@ -6,7 +6,7 @@
 [Approved Drones](#)
 
 # Setup
-[How to Create a New Project (Tynker App)]](#)
+[How to Create a New Project (Tynker App)](#)
 
 [How to Remove an Actor (Tynker App)](#)
 
