@@ -6,7 +6,7 @@
 [Approved Drones](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/tools#approved-drones)
 
 # Setup
-[How to Create a New Project (Tynker App)](#)
+[How to Create a New Project (Tynker App)](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/How-to-Create-a-New-Project)
 
 [How to Remove an Actor (Tynker App)](#)
 
