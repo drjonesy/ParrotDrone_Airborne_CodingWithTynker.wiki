@@ -81,7 +81,7 @@ Examples of these look like the following....
 
 <h2>Quad-Copter Mode</h2>
 
-<img src="images/tools/approved-drones/parrot-swing-copter.png" />
+<img name="swing" src="images/tools/approved-drones/parrot-swing-copter.png" />
 
 <h2>Plane Mode</h2>
 <p>In plane mode the sound from the Swing almost disappears. Speeds up to <strong>18 MPH</strong></p>
