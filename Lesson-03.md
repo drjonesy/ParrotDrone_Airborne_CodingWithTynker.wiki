@@ -43,4 +43,20 @@
 
 8. In the <strong>Library</strong> drag and snap a <strong>land</strong> block under the <strong>forward</strong> block.
 
-<img src="images/lesson-03/block-land.png">
+<img src="images/lesson-03/popUpNumPadClickOk.png">
+
+##### Next we will save the project.
+
+9. Find the <strong>back</strong> arrow in the top-left of the screen. Click it to display the save settings.
+
+<img src="images/lesson-03/tynker-backButton.png">
+
+10. Click on the text field to change the project name. You might have to backspace to clear the current project title.
+
+<img src="images/lesson-03/tynker-projectTitle.png">
+
+11. Name the project <strong>Fly Forward and Save</strong> (save is part of the name)
+
+12. Click <strong>Done</strong> for iOS and the <strong>return arrow</strong> for Android
+
+<img src="images/lesson-03/tynker-titleDoneButton.png">
