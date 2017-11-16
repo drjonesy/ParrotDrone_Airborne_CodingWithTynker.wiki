@@ -43,7 +43,7 @@
 
 8. In the <strong>Library</strong> drag and snap a <strong>land</strong> block under the <strong>forward</strong> block.
 
-<img src="images/lesson-03/popUpNumPadClickOk.png">
+<img src="images/lesson-03/block-land.png">
 
 ##### Next we will save the project.
 
