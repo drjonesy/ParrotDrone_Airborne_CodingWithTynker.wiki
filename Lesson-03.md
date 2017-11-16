@@ -17,16 +17,30 @@
 
 1. Create a New Project
 
-2. In the Control/Flow (Loops) drag an on start block onto the stage.
+2. In the <strong>Control/Flow (Loops)</strong> drag an <strong>on start</strong> block onto the stage.
 
 <img src="images/lesson-03/blocks-onStartTakeOff.png">
 
-3. In the Library drag and snap a take off block under the on start block.
+3. In the <strong>Library</strong> drag and snap a <strong>take off</strong> block under the <strong>on start</strong> block.
 
-4. In the Library find the forward for [ 1 ] seconds block. If you want to know more about this block, drag it onto the help monster in the top-right corner.
+4. In the <strong>Library</strong> find the <strong>forward for [ 1 ] seconds</strong> block. If you want to know more about this block, drag it onto the <strong>help monster</strong> in the top-right corner.
 
 <img src="images/lesson-03/block-forwardFor1Seconds.png">
 
 <blockquote><strong>Block Description: </strong>
 	<br>"Forward For" moves the Parrot drone forward for the specified number of seconds.
 </blockquote>
+
+5. Drag and snap the <strong>forward for [ 1 ] seconds</strong> block under the <strong>take off</strong> block.
+
+6. Take your finger and press the number 1 between the words <u>for</u> and <u>seconds</u>.
+
+<img src="images/lesson-03/pressNumberOnBlock.png">
+
+7. A number pad will appear. Change the number <strong>1</strong> to a <strong>3</strong> and click the <strong>OK</strong> button.
+
+<img src="images/lesson-03/popUpNumPadClickOk.png">
+
+8. In the <strong>Library</strong> drag and snap a <strong>land</strong> block under the <strong>forward</strong> block.
+
+<img src="images/lesson-03/block-land.png">
