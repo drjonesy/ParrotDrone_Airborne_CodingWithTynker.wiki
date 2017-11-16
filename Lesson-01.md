@@ -34,3 +34,9 @@ under the take off block.
 10. Click the orange and white play button. If the drone isn't flying, you might need to tap the drone box. It is highlighted in red below. Once the drone has connected, you will see a green dot in the box. It is connected. Push the play button again.
 
 <img src="images/lesson-01/tynker-pushPlay.png">
+
+## Challenges
+
+<p>The challenge area is optional but encouraged. Each lesson will be followed by at least one challenge. The challenges will cover the current and all previous lessons.</p>
+
+<img src="images/lesson-01/challenge-1-title.svg">
