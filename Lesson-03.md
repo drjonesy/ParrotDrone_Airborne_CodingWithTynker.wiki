@@ -15,11 +15,18 @@
 	<br>[7] Remove the start up code.
 </blockquote>
 
-1.
+1. Create a New Project
 
-2.
+2. In the Control/Flow (Loops) drag an on start block onto the stage.
 
-3.
+<img src="images/lesson-03/blocks-onStartTakeOff.png">
 
-4.
+3. In the Library drag and snap a take off block under the on start block.
 
+4. In the Library find the forward for [ 1 ] seconds block. If you want to know more about this block, drag it onto the help monster in the top-right corner.
+
+<img src="images/lesson-03/block-forwardFor1Seconds.png">
+
+<blockquote><strong>Block Description: </strong>
+	<br>"Forward For" moves the Parrot drone forward for the specified number of seconds.
+</blockquote>
