@@ -17,7 +17,7 @@
 [Required for All New Drone Projects](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/Required-for-All-New-Drone-Projects)
 
 # Start Coding
-[Lesson 1: Testing the Drone](#)
+[Lesson 1: Testing the Drone](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/Lesson-01)
 
 [Lesson 2: Block Help](#)
 
