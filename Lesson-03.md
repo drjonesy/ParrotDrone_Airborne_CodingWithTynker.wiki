@@ -60,3 +60,30 @@
 12. Click <strong>Done</strong> for iOS and the <strong>return arrow</strong> for Android
 
 <img src="images/lesson-03/tynker-titleDoneButton.png">
+
+13. Check <strong>learn</strong> and <strong>robotics</strong> under Set Tags.
+
+<img src="images/lesson-03/tynker-setTags-completeBlockCode.png">
+
+14. Click the <strong>Save</strong> button. You will see your project listed in the <strong>My Projects</strong> window.
+
+<img src="images/lesson-03/clickSave.png">
+
+15. Click on your project <strong>Fly Forward and Save</strong>. This will open your project back up.
+
+<img src="images/lesson-03/tynker-clickFlyForwardAndSaveProject.png">
+
+16. Your Project has been saved. Make sure your drone is connected.
+
+17. Click the play button to watch your code in action.
+
+<h3 align="center">Terminology Block Review</h3>
+
+<p>In this lesson we used the <strong>take off, forward,</strong> and <strong>land</strong>. In the drone flight the real term for these blocks is different.</p>
+
+* <strong>take off</strong> and <strong>land = Throttle</strong>
+* <strong>forward</strong> and <strong>backward = Pitch</strong>
+
+<img src="images/lesson-03/drone-pitch.png">
+
+<img src="images/lesson-03/drone-throttle.png">
