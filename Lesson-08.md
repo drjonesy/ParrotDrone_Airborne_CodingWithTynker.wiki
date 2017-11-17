@@ -62,7 +62,7 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 
 15. Here is the full code with the <strong>repeat</strong> block and <strong>reCharge</strong> function inside.
 
-<img src="images/lesson-08/blocks-comp.png">
+<img src="images/lesson-08/blocks-complete.png">
 
 16. The moment we step into the <strong>repeat</strong> block the drone flies forward 1 second, and then it runs the <strong>reCharge</strong> function which entails (stop, land, wait 4 seconds, take off), the drone then turns right by 90 degrees, and the process repeats 3 more times and lands.
 
