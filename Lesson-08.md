@@ -192,6 +192,9 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 
 <img name="challenge-2-help" src="images/lesson-08/challenge-2-title-help.png">
 
+[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 2 (Help)](#challenge-2-help)
+
+
 <p>In this section we will explain Lesson 8 Challenge 2 by breaking it up into how we built each function.</p>
 
 #### <u>Building the reCharge function</u>
