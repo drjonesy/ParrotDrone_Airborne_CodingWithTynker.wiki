@@ -1,6 +1,6 @@
 <h1 name="lesson-8">Lesson 8: Functions</h1>
 
-[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2)
+[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 2 (Help)](#challenge-2-help)
 
 
 <p>This will be our last chapter in this book. Once you understand functions you can do almost anything.<br>
@@ -74,7 +74,7 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 
 ## Challenges
 
-[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2)
+[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 2 (Help)](#challenge-2-help)
 
 
 <img name="challenge-1" src="images/lesson-08/challenge-1-title.png">
@@ -155,10 +155,39 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 
 5. Click the plus sign next to <strong>else</strong> so there are three options.
 
-6. Using the Math blocks. 
+6. Using the <strong>Math</strong> blocks. 
 	<br>Set the <strong>if</strong> parameter to: <strong>[ number ] = [ 0 ]</strong> 
 	<br>Set <strong>if else</strong> to <strong>[ number ] = [ 1 ]</strong>
 
+7. Under the <strong>if</strong>, insert the block <strong>left for [ 2 ] seconds</strong>. 
+    <br>Under the <strong>else if</strong>, insert the block r<strong>ight for [ 2 ] seconds</strong>.
+    <br>Under the <strong>else</strong>, insert the block <strong>forward for [ 1.5 ] seconds</strong>.
 
+8. Create a New Function called: <strong>randomPattern</strong>. Give it <u>2</u> parameters. Name the parameters <strong>randNum1</strong> and <strong>randNum2</strong>.
 
+9. Create two new variables: <strong>num_1</strong> and <strong>num_2</strong>.
 
+10. Set the values of both <strong>num_1</strong> and <strong>num_2</strong> under the <strong>on start</strong> block.
+    <br>Set the value of <strong>num_1 = pick random [ 0 ] to [ 2 ]</strong>
+    <br>Set the value of <strong>num_2 = pick random [ 1 ] to [ 4 ]</strong>
+
+11. Under function <strong>randomPattern</strong> attach a <strong>repeat</strong> block. 
+    <br>Put <strong>randNum2</strong> in the <strong>repeat</strong> block parameter.
+
+12. Inside the <strong>repeat</strong> block snap in the function <strong>randomFlight</strong>. For the <strong>randomFlight</strong> parameter, drag in the variable parameter <strong>randNum2</strong>.
+
+13. Inside the <strong>repeat</strong> block and under the <strong>randomFlight</strong> function, drag and snap in the <strong>reCharge</strong> function. For the <strong>reCharge</strong> parameter, drag in the variable parameter <strong>randNum1</strong>.
+
+14. Now under the <strong>set [ num_2 ]</strong> block, snap in the <strong>randomPattern</strong> block. 
+    <br>Set the parameter <strong>randNum1</strong> to <strong>num_1</strong>.
+    <br>Set the parameter <strong>randNum2</strong> to <strong>num_2</strong>.
+
+15. After the <strong>randomPattern</strong> block, snap in a <strong>land</strong> block.
+
+<h3 align="center">Think about it?</h3>
+
+<p>That was the last project. Was it hard or easy for you? If it was hard that is to be expected. We did a lot. If you couldn't figure it out, don't worry. On the next few pages we will break down the code for this challenge and show you how we built the code.</p>
+
+<p>If you have any additional questions about the code blocks remember to use the help monster. You can also try visiting my free site at:</p>
+
+<img name="challenge-2-help" src="images/lesson-08/challenge-2-title-help.png">
