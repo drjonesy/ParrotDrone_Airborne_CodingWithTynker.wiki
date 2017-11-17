@@ -87,3 +87,43 @@
 <img src="images/lesson-03/drone-pitch.png">
 
 <img src="images/lesson-03/drone-throttle.png">
+
+## Challenges
+
+<img name="challenge-1" src="images/lesson-03/challenge-1-title.png">
+
+1. Create a New Project with the blocks on the right.
+
+2. Between the <strong>take off</strong> and <strong>land</strong> blocks, insert a <strong>forward for [ 2 ] seconds</strong> followed by a <strong>stop</strong> block.
+
+<img src="images/lesson-03/c1-betweenBlock.png">
+
+3. Repeat step 2 three more times before you land.
+
+4. The drone should take off, fly forward, stop, fly forward, stop, fly forward, stop, and land. 
+
+
+<h3 align="center">Think about it?</h3>
+
+<p>Did you successfully build the code? Try other combinations using the four blocks you've encountered. <strong>take off, forward, stop,</strong> and <strong>land</strong>.</p>
+
+<p>Did you come up with any cool ideas? Make it a competition with friends and other drone coders. Get a group of drone coders and assign a task or destination. Using a start and stop watch, time each other to see who can do the task the fastest.</p>
+
+<img name="challenge-2" src="images/lesson-03/challenge-2-title.png">
+
+
+1. For this challenge, find two or more block looking objects.
+
+2. Place them both on the ground with a foot in between them. 
+
+3). Create the code that tells the drone to take off and fly over the 1st object and land. Continue to fly up and over the next object and land again. Repeat the process until you have no more objects to fly (jump) over.
+
+<blockquote>Hint: Try using the <strong>stop</strong> block</blockquote>
+
+<img src="images/lesson-03/c2-preview.png">
+
+<h3 align="center">Think about it?</h3>
+
+<p>Were you successful? How would this apply to the professional world? What companies are using drones? How are they using drones? Do some research on the Internet to find out how companies are using drones in the professional world.</p>
+
+<img name="challenge-3" src="images/lesson-03/challenge-3-title.png">
