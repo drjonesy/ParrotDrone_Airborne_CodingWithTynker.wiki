@@ -36,6 +36,6 @@
 # Other
 [Resources and Notes](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/resources-and-notes)
 
-[Acknowledgments](#)
+[Acknowledgments](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/acknowledgments)
 
 [© Copyrighted ™ Trademarked Material](#)
