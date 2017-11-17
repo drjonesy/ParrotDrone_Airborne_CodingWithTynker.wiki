@@ -156,8 +156,8 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 5. Click the plus sign next to <strong>else</strong> so there are three options.
 
 6. Using the Math blocks. 
-	Set the <strong>if</strong> parameter to: <strong>[ number ] = [ 0 ]</strong> 
-	Set <strong>if else</strong> to <strong>[ number ] = [ 1 ]</strong>
+	<br>Set the <strong>if</strong> parameter to: <strong>[ number ] = [ 0 ]</strong> 
+	<br>Set <strong>if else</strong> to <strong>[ number ] = [ 1 ]</strong>
 
 
 
