@@ -1,6 +1,6 @@
 <h1 name="lesson-8">Lesson 8: Functions</h1>
 
-[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 3](#challenge-3)
+[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2)
 
 
 <p>This will be our last chapter in this book. Once you understand functions you can do almost anything.<br>
@@ -71,3 +71,94 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 <h3 align="center">Think about it?</h3>
 
 <p>This was a very basic example but an important one. You now understand that you can shrink multiple blocks into one function and reuse the function over and over saving time. What else could you do with functions... Try out the challenges... </p>
+
+## Challenges
+
+[Lesson 8](#lesson-8) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2)
+
+
+<img name="challenge-1" src="images/lesson-08/challenge-1-title.png">
+
+<p>If you haven't guessed yet by the title, you can add parameters to your function. If it's not already open, open up Lesson 8 with all code you created in it.</p>
+
+<p>When we created the function <strong>reCharge </strong>the pop-up window had the option to add a <strong>parameter</strong>.</p>
+
+<img src="images/lesson-08/c1-popup-createFunctionAndCode.png">
+
+1. Open Lesson 8.
+
+2. Locate the <strong>reCharge</strong> function block. Find the white pencil surrounded by the black oval (pill). Click on it. This will open a similar window to the <strong>Create Function</strong> called <strong>Edit Function.</strong>
+
+3. In the <strong>Edit Function</strong> window you can <u>add</u> or <u>remove</u> <strong>parameters</strong> from the function. 
+
+4. In this challenge, click on the <strong>+ Add Parameter</strong> button.
+
+5. Name the new parameter: <strong>waitNumSec</strong>. - This is that word shortening again. 
+
+<blockquote>waitNumSec = Wait a certain number of seconds.</blockquote>
+
+<img src="images/lesson-08/c1-popup-editFunction.png">
+
+6. Click the <strong>Save</strong> button
+
+7. Notice the function block changes and now has a prefilled <u>custom variable</u> called: <strong>waitNumSec</strong>
+
+<img src="images/lesson-08/c1-block-reChargeParameterNoBlocks.png">
+
+8. Place your finger on top of the new parameter variable: <strong>waitNumSec</strong>. Drag it down and over the number <strong>4</strong> in the <strong>wait</strong> block.
+
+9) Your <strong>reCharge</strong> function should look similar to the code below.
+
+<img src="images/lesson-08/c1-block-reChargeParameterBlocks.png">
+
+10. To see the updated changes in the <strong>reCharge</strong> function block on the left, you need to switch to a different category like <strong>Library</strong> and then back to the <strong>Functions</strong>.
+
+11. Your blocks on the left side should now be updated.
+
+<img src="images/lesson-08/c1-blocks-reChargeParameters.png">
+
+12. Continue onto next page for the challenge...
+
+13) The challenge is simple. The code below is the old block of code.
+
+<img src="images/lesson-08/c1-blocks-old-code.png">
+
+14) Create a new variable called: <strong>num_4</strong>
+
+15) Under the <strong>on start</strong> block set the <strong>num_4</strong> variable to the number <strong>4</strong>.
+
+16) Replace the old <strong>reCharge</strong> function block with the updated version.
+
+17) Set the parameters for the <strong>repeat</strong> block and <strong>reCharge</strong> block to <strong>num_4</strong>.
+
+18) Save project as: <strong>Functions with Parameters</strong>
+
+<h3 align="center">Think about it?</h3>
+
+<p>What did you think about this project? Are you starting to understand functions better? In the next challenge we will add more than one parameter to a function.</p>
+
+<img name="challenge-2" src="images/lesson-08/challenge-2-title.png">
+
+<p>For this challenge we will use new blocks:</p>
+
+<img src="images/lesson-08/c2-block-compareEqualsTo.png">
+
+<img src="images/lesson-08/c2-blocks-if-elseIf-else.png">
+
+1. Create a New Project	
+								
+2. ReCreate the <strong>reCharge</strong> function from the last challenge with the parameter <strong>waitNumSecs</strong>.
+
+3. Create a New Function called: <strong>randomFlight</strong> with a single parameter called: <strong>number</strong>
+
+4. Drag and snap in an <strong>if else</strong> block under <strong>randomFlight</strong>.
+
+5. Click the plus sign next to <strong>else</strong> so there are three options.
+
+6. Using the Math blocks. 
+	Set the <strong>if</strong> parameter to: <strong>[ number ] = [ 0 ]</strong> 
+	Set <strong>if else</strong> to <strong>[ number ] = [ 1 ]</strong>
+
+
+
+
