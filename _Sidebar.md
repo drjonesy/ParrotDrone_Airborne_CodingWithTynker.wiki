@@ -38,4 +38,4 @@
 
 [Acknowledgments](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/acknowledgments)
 
-[© Copyrighted ™ Trademarked Material](#)
+[© Copyrighted ™ Trademarked Material](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/copyright-trademarked)
