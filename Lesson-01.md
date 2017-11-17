@@ -1,6 +1,8 @@
-# Lesson 1: Testing the Drone
+<h1 name="lesson-1">Lesson 1: Testing the Drone</h1>
+
 [Lesson 1](#lesson-1) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 3](#challenge-3)
-<p name="lesson-1">For the first lesson we will simply tell the drone to take off and then land.</p>
+
+<p>For the first lesson we will simply tell the drone to take off and then land.</p>
 
 1. On the left side of the stage are the different blocks we will be using provided by Tynker and Parrot.
 

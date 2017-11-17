@@ -1,7 +1,8 @@
-# Lesson 2: Block Help
+<h1 name="lesson-2">Lesson 2: Block Help</h1>
+
 [Lesson 2](#lesson-2) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2)
 
-<p name="lesson-2">Now that you've created your first project and possibly tackled the challenges in Lesson 1. You might begin to play with more blocks or perhaps you'd like to know what each block does.</p>
+<p>Now that you've created your first project and possibly tackled the challenges in Lesson 1. You might begin to play with more blocks or perhaps you'd like to know what each block does.</p>
 
 <p>There are two ways to finding this information out.</p>
 
