@@ -34,7 +34,7 @@
 [Lesson 8: Functions](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/Lesson-08)
 
 # Other
-[Resources and Notes](#)
+[Resources and Notes](/drjonesy/ParrotDrone_Airborne_CodingWithTynker/wiki/resources-and-notes)
 
 [Acknowledgments](#)
 
