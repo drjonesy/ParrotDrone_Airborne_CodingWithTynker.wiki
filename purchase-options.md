@@ -2,7 +2,7 @@
 
 ### Book Print Edition
 
-<p>If you'd like a Printed Copy of this course search Amazon.com for <a target="_blank" href="https://www.amazon.com/Drone-Using-Blocks-step-step/dp/1973109425/ref=sr_1_1_twi_pap_1?ie=UTF8&qid=1510898031&sr=8-1&keywords=code+a+drone+using+blocks">Code a Drone Using Blocks</a></p>
+<p>If you'd like a Printed Copy of this course search <a target="_blank" href="https://www.amazon.com/Drone-Using-Blocks-step-step/dp/1973109425/ref=sr_1_1_twi_pap_1?ie=UTF8&qid=1510898031&sr=8-1&keywords=code+a+drone+using+blocks">Amazon.com for Code a Drone Using Blocks</a></p>
 
 ### Tablet Options
 
