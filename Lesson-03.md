@@ -88,9 +88,11 @@
 
 <img src="images/lesson-03/drone-throttle.png">
 
-[Lesson 3](#lesson-3) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 3](#challenge-3)
+
 
 ## Challenges
+
+[Lesson 3](#lesson-3) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 3](#challenge-3)
 
 <img name="challenge-1" src="images/lesson-03/challenge-1-title.png">
 
