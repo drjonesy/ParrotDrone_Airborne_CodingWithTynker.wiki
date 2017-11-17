@@ -200,8 +200,37 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 
 <img src="images/lesson-08/c2-help-function-reCharge.png">
 
-2) To build the <strong>reCharge</strong> block. We created a new function called reCharge and gave it one <strong>parameter</strong> named: <strong>waitNumSecs</strong>.
+2. To build the <strong>reCharge</strong> block. We created a new function called reCharge and gave it one <strong>parameter</strong> named: <strong>waitNumSecs</strong>.
 
-3) We then set the <strong>wait</strong> block parameter to the <u>parameter variable</u> <strong>waitNumSecs</strong>.
+3. We then set the <strong>wait</strong> block parameter to the <u>parameter variable</u> <strong>waitNumSecs</strong>.
 
-4) By doing this, when we use the the <strong>reCharge</strong> block and set the parameter to <strong>4</strong> or any other number, it assigns the <strong>wait</strong> block the parameter value of the <strong>reCharge</strong> block.
+4. By doing this, when we use the the <strong>reCharge</strong> block and set the parameter to <strong>4</strong> or any other number, it assigns the <strong>wait</strong> block the parameter value of the <strong>reCharge</strong> block.
+
+#### <u>Building the randomFlight function</u>
+
+1. Take a look at the randomPattern function below.
+
+<img src="images/lesson-08/c2-help-function-randomFlight.png">
+
+2. This function is what might have made this challenge hard. This function uses two new blocks: the <strong>" = "</strong> block or <strong>equal</strong> block and <strong>if, if else, else</strong> block.
+
+3. The <strong>" = "</strong> block compares two values. In our example we are comparing the <strong>number</strong> parameter variable to <u>three possible answers</u>.
+
+<img src="images/lesson-08/c2-help-blocks-compareTo.png">
+
+4. The 1st test checks if <strong>number = 0</strong> and the 2nd test checks if <strong>number = 1</strong>.
+<br> - If the first two tests fail, then the last <strong>else</strong> block runs its code ignoring the first two tests.
+
+#### <u>Building the randomPattern function</u>
+
+1. Take a look at the <strong>randomPattern</strong> function below.
+
+2. Notice the parameter names <strong>randNum1</strong> and <strong>randNum2</strong>. 
+
+<img src="images/lesson-08/c2-help-function-randomPattern.png">
+
+3. All this function does is run a <strong>repeat</strong> block the number of times the value of <strong>randNum2</strong>. Within the <strong>repeat</strong> block it runs the function <strong>randomFlight</strong> and assigns the parameter variable <strong>number</strong> to the value of <strong>randNum2</strong>. Next, it runs the function <strong>reCharge</strong> and assigns the parameter variable <strong>waitNumSecs</strong> to the value of <strong>randNum1</strong>.
+
+4. Finally, we use the <strong>on start</strong> block and set the values for the two variables we created: <strong>num_1</strong> is set to random number from <strong>0</strong> to <strong>2</strong> and <strong>num_2</strong> is set to random number from <strong>1</strong> to <strong>4</strong>. We then run the function <strong>randomPattern</strong> and assign the <strong>randNum1</strong> to <strong>num_1</strong> and <strong>randNum2</strong> to<strong> num_2</strong>. Finish with <strong>a land</strong> block.
+
+<img src="images/lesson-08/c2-help-blocks-onStartToLand.png">
