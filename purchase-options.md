@@ -2,7 +2,7 @@
 
 <p>All resources needed for this course can be found on Amazon.com</p>
 
-<p>If you'd like a Printed Copy of this course either search Amazon.com for <a target="_blank" href="https://www.amazon.com/Drone-Using-Blocks-step-step/dp/1973109425/ref=sr_1_1_twi_pap_1?ie=UTF8&qid=1510898031&sr=8-1&keywords=code+a+drone+using+blocks">Code a Drone Using Blocks</a></p>
+<p>If you'd like a Printed Copy of this course search Amazon.com for <a target="_blank" href="https://www.amazon.com/Drone-Using-Blocks-step-step/dp/1973109425/ref=sr_1_1_twi_pap_1?ie=UTF8&qid=1510898031&sr=8-1&keywords=code+a+drone+using+blocks">Code a Drone Using Blocks</a></p>
 
 <p>If you don't have a tablet then try the new <a href="https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=tablet&rh=i%3Aaps%2Ck%3Atablet" target="_blank">Amazon Fire 7 Tablet</a>. It's only $49.99. There are also cheapear tablets if you look harder. The Tablet needs to have bluetooth and run either Android or iOS.</p>
 
