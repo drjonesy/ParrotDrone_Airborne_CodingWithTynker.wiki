@@ -127,3 +127,26 @@
 <p>Were you successful? How would this apply to the professional world? What companies are using drones? How are they using drones? Do some research on the Internet to find out how companies are using drones in the professional world.</p>
 
 <img name="challenge-3" src="images/lesson-03/challenge-3-title.png">
+
+<p>If you are feeling adventurous and want to try something new then try this challenge. Warning: We will be introducing a new block in this challenge.</p>
+
+<img src="images/lesson-03/c3-block-stop.png">
+
+<p>"Stop" stops the Parrot drone from moving and puts it into a hover state.</p>
+
+<img src="images/lesson-03/c3-block-wait.png">
+
+<p>"Wait" block waits for the specified number of seconds before continuing the script.</p>
+
+1. Repeat Challenge 2.
+
+2. When you land, swap the <strong>stop</strong> block with the <strong>wait</strong> block.
+
+3. Set the <strong>wait</strong> number to <strong>4</strong> seconds.
+
+<h3 align="center">Think about it?</h3>
+
+<p>What did you learn? How does the <strong>wait</strong> block differ from the <strong>stop</strong> block. 
+Switch up the blocks. Have the drone <strong>fly forward</strong> and then <strong>stop</strong> and <strong>land</strong>. For the second pass, have the drone <strong>take off, stop, fly forward, wait [ 2 ] seconds,</strong> then land.</p>
+
+<p>Were there any differences between the <strong>stop</strong> and <strong>wait</strong> blocks ability?</p>
