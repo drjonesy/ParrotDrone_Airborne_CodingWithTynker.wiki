@@ -191,3 +191,17 @@ In Lesson 7 we learned about variables. <strong>Variables</strong> are blocks th
 <p>If you have any additional questions about the code blocks remember to use the help monster. You can also try visiting my free site at:</p>
 
 <img name="challenge-2-help" src="images/lesson-08/challenge-2-title-help.png">
+
+<p>In this section we will explain Lesson 8 Challenge 2 by breaking it up into how we built each function.</p>
+
+##### <u>Building the reCharge function</u>
+
+1. Take a look at the function below.
+
+<img src="images/lesson-08/c2-help-function-reCharge.png">
+
+2) To build the <strong>reCharge</strong> block. We created a new function called reCharge and gave it one <strong>parameter</strong> named: <strong>waitNumSecs</strong>.
+
+3) We then set the <strong>wait</strong> block parameter to the <u>parameter variable</u> <strong>waitNumSecs</strong>.
+
+4) By doing this, when we use the the <strong>reCharge</strong> block and set the parameter to <strong>4</strong> or any other number, it assigns the <strong>wait</strong> block the parameter value of the <strong>reCharge</strong> block.
