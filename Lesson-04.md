@@ -2,7 +2,7 @@
 [Lesson 4](#lesson-4) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 3](#challenge-3)
 
 <blockquote><strong>Parameters:</strong>
-<br><u>tAngle:</u> number of degrees 
+<br><u>Angle:</u> number of degrees 
 to turn clockwise</blockquote>
 
 <p name="lesson-4">We are introducing new blocks again.</p>
