@@ -1,5 +1,3 @@
-<h1 name="title">Purchase Options</h1>
-
 <p>All resources needed for this course can be found on Amazon.com</p>
 
 ### Book Print Edition
