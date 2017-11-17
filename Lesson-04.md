@@ -1,11 +1,11 @@
-# Lesson 4: Fly forward, turn around, and come back
+<h1 name="lesson-4">Lesson 4: Fly forward, turn around, and come back</h1>
 [Lesson 4](#lesson-4) | [Challenge 1](#challenge-1) | [Challenge 2](#challenge-2) | [Challenge 3](#challenge-3)
 
 <blockquote><strong>Parameters:</strong>
 <br><u>Angle:</u> number of degrees 
 to turn clockwise</blockquote>
 
-<p name="lesson-4">We are introducing new blocks again.</p>
+<p>We are introducing new blocks again.</p>
 
 <img src="images/lesson-04/block-turnLeftBy.png">
 
