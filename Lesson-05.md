@@ -5,7 +5,7 @@
 
 <p>We are introducing new blocks again.</p>
 
-<img src="images/lesson-05/block-rightFor.png">
+<img src="images/lesson-05/block-leftFor.png">
 
 <p>"Left For" moves the Parrot drone left for the specified number of seconds.</p>
 
@@ -34,7 +34,7 @@
 
 8. Press play to test your code.
 
-<img src="images/lesson-05/blocks-complete.png">
+<img src="images/lesson-05/blocks.png">
 
 ## Challenges
 
